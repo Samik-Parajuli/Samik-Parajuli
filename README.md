@@ -46,7 +46,6 @@
 | 🌐 Web App Pentesting | Burp Suite, PortSwigger Web Security Academy |
 | 🏢 Active Directory Attacks | ADCS ESC1, enumeration, privesc chains |
 | 📦 HackTheBox Machines | Windows AD boxes + Linux CVE exploitation |
-| 📚 CAPen Exam Prep | 12-week self-built roadmap — [daily logs here](https://github.com/Samik-Parajuli/CAPen-journey) |
 
 ## 🛠️ Arsenal
 
